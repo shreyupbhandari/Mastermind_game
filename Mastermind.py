@@ -1,8 +1,3 @@
-#Name: Shreyup Bhandari
-#Date: 29-10-25
-#Purpose: Mastermind Mini Project
-
-
 from graphics import *
 import random
 
@@ -22,10 +17,10 @@ def window_draw(game_window):
     submit_rectangle.setOutline("black")
     submit_rectangle.setFill("grey")
     submit_rectangle.draw(game_window)
-    submit_text=Text(Point(75,725),"Go!")
+    submit_text=Text(Point(75,725), "Go!")
     submit_text.setSize(18)
     submit_text.draw(game_window)
-    #Looping through the set coordinates in accordance to the main rectangular's area
+    #Looping through the set coordinates in accordance with the main rectangle's area
     for i in range(200,593,56):
         box_lines=Line(Point(50,i),Point(350,i))
         box_lines.draw(game_window)
@@ -40,7 +35,7 @@ def window_draw(game_window):
                 circle_initial_xcoordinate+=38
         circle_initial_ycoordinate+=56
         circle_initial_xcoordinate=200
-    #for options box, made list to track colors easily through a loop
+    #for options box, made a list to track colors easily through a loop
     optionscircle_y=256
     colorlist=["Blue","Green","Pink","Purple","Red","Yellow"]
     
@@ -61,14 +56,14 @@ def playing_game(game_window,locked_text):
     y_range_total=[]#list to keep the y-coordinates of the option circles
     option_y1=240 #calculated this by reducing the centre point by the radius of the circle drawn
     option_y2=272
-    winner_text=Text(Point(300,50),"You Won!")
+    winner_text=Text(Point(300,50), "You Won!")
     winner_text.setFill("red")
     winner_text.setSize(24)
-    loser_text=Text(Point(300,50),"You Lost!")
+    loser_text=Text(Point(300,50), "You Lost!")
     loser_text.setFill("red")
     loser_text.setSize(24)
     
-    attempts_left_text=Text(Point(475,50),"Attempts Left:")
+    attempts_left_text=Text(Point(475,50), "Attempts Left:")
     attempts_left_text.setSize(15)
     attempts_left_text.setFill("black")
     attempts_left_text.draw(game_window)
